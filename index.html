@@ -605,6 +605,14 @@ profissional.<span class="tk">proximoPasso</span>(); <span class="tp">// primeir
       </div>
     </footer>
 
+      <div class="lightbox" id="lightbox" role="dialog" aria-label="Visualização da tela do TrackIt">
+        <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Fechar">&times;</button>
+        <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Tela anterior">&#8249;</button>
+        <img id="lbImg" src="" alt="">
+        <figcaption id="lbCaption"></figcaption>
+        <span class="lb-count" id="lbCount"></span>
+        <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Próxima tela">&#8250;</button>
+      </div>
     <script>
       (function () {
         var root = document.documentElement;
@@ -833,13 +841,5 @@ profissional.<span class="tk">proximoPasso</span>(); <span class="tp">// primeir
       })();
     </script>
 
-      <div class="lightbox" id="lightbox" role="dialog" aria-label="Visualização da tela do TrackIt">
-        <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Fechar">&times;</button>
-        <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Tela anterior">&#8249;</button>
-        <img id="lbImg" src="" alt="">
-        <figcaption id="lbCaption"></figcaption>
-        <span class="lb-count" id="lbCount"></span>
-        <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Próxima tela">&#8250;</button>
-      </div>
   </body>
 </html>
