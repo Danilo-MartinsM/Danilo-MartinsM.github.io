@@ -4,14 +4,14 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Danilo Martins Moreira | Portfólio</title>
-    <meta name="description" content="Técnico de suporte e infraestrutura de TI em Paracuru, CE. Conheça o TrackIt e o chatbot de clínica, sistemas web que eu desenvolvi." />
+    <meta name="description" content="Técnico de suporte e infraestrutura de TI em Paracuru, CE. Conheça o TrackIt e a central de atendimento para clínicas, sistemas web que eu desenvolvi." />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
     <style>
       /* Cores. A página é preta e branca; quem traz cor são os projetos:
-         o azul é o do TrackIt e o verde é o do painel do chatbot. */
+         o azul é o do TrackIt e o verde é o da central de atendimento. */
       :root {
         color-scheme: light;
         --fundo: #ffffff;
@@ -85,8 +85,8 @@
       .tira { display: grid; grid-template-columns: 1.92fr 1.92fr repeat(4, .462fr); gap: 14px; margin-top: 40px; }
       .tira .larga { aspect-ratio: 1.92; }
       .tira .alta { aspect-ratio: .462; }
-      .mosaico { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: 14px; margin-top: 40px; }
-      .mosaico .principal { grid-row: span 2; }
+      .mosaico { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 40px; }
+      .mosaico .principal { grid-column: span 2; grid-row: span 2; }
       .nota { margin-top: 14px; font-size: .94rem; }
 
       /* Sobre, experiência e contato */
@@ -123,7 +123,7 @@
         .duas, .coluna, .trackit .lado { grid-template-columns: minmax(0, 1fr); }
         .tira { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
         .tira .larga { grid-column: 1 / -1; }
-        .mosaico { grid-template-columns: 1fr 1fr; grid-template-rows: auto; gap: 10px; }
+        .mosaico { grid-template-columns: 1fr 1fr; gap: 10px; }
         .mosaico .principal { grid-column: 1 / -1; grid-row: auto; }
       }
       @media (max-width: 480px) { .topo { gap: 0 16px; } .topo button { margin-left: 0; } }
@@ -146,7 +146,7 @@
     <header class="largura apresentacao">
       <h1>Danilo Martins Moreira</h1>
       <div class="duas">
-        <p>Sou técnico de suporte e infraestrutura de TI e estudo Análise e Desenvolvimento de Sistemas. Também programo: fiz o TrackIt, um sistema para controlar equipamentos de TI, e estou fazendo um chatbot de WhatsApp para clínica. Procuro minha primeira vaga como desenvolvedor web.</p>
+        <p>Sou técnico de suporte e infraestrutura de TI e estudo Análise e Desenvolvimento de Sistemas. Também programo: fiz o TrackIt, um sistema para controlar equipamentos de TI, e estou fazendo uma central de atendimento no WhatsApp para clínicas. Procuro minha primeira vaga como desenvolvedor web.</p>
         <ul class="links">
           <li>Paracuru, CE</li>
           <li><a href="mailto:danilo.martins.dev@gmail.com">danilo.martins.dev@gmail.com</a></li>
@@ -191,16 +191,19 @@
 
         <section class="faixa chatbot" aria-labelledby="t-chatbot">
           <div class="largura" data-galeria>
-            <h2 id="t-chatbot">Chatbot de clínica</h2>
-            <p class="situacao">Em desenvolvimento. Feito com Node.js, Express, Prisma, Gemini e a API oficial do WhatsApp (Meta).</p>
+            <h2 id="t-chatbot">Central de atendimento para clínicas</h2>
+            <p class="situacao">Em desenvolvimento. Feito com Node.js, Express, PostgreSQL, Prisma, Gemini e a API oficial do WhatsApp (Meta).</p>
             <div class="duas" style="margin-top:1.6em;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
-              <p>É o primeiro atendimento de uma clínica de home care. O paciente escreve no WhatsApp, a IA entende o que ele precisa e organiza o pedido antes de passar para a atendente.</p>
-              <p style="margin-top:0">Cada setor (Central, Enfermagem, Financeiro) tem seu número, e todos caem no mesmo painel. A atendente vê só as conversas do próprio setor. O histórico fica salvo, então ninguém precisa perguntar tudo de novo.</p>
+              <p>Uma clínica de home care recebe muitas mensagens por dia no WhatsApp, e a equipe repete sempre as mesmas perguntas: quem é, de qual paciente, o que precisa. Aqui a IA pergunta primeiro e passa a conversa com um resumo para a atendente. Se for urgente, orienta ligar para o 192 e põe a conversa no topo da fila.</p>
+              <p style="margin-top:0">Cada setor (Central, Enfermagem, Financeiro) tem seu número, e tudo chega no mesmo painel. O sistema também guarda a ficha dos contatos, dos pacientes, com plano, remédios, alergias e cuidados, e dos profissionais que acompanham cada um. Quando a IA ouve um remédio na conversa, ela só sugere. Quem confirma é a equipe.</p>
             </div>
             <div class="mosaico">
-              <button type="button" class="tela principal" data-grande="atendimento-clinicas/img/painel-urgencia.png" data-legenda="Painel da equipe, com a conversa urgente em primeiro na fila"><img src="atendimento-clinicas/img/painel-urgencia.png" alt="Painel do chatbot com uma conversa urgente no topo da fila" loading="lazy" /></button>
-              <button type="button" class="tela" data-grande="atendimento-clinicas/img/dados-do-atendimento.png" data-legenda="Conversa aberta, com o resumo feito pela IA, etiquetas e contato"><img src="atendimento-clinicas/img/dados-do-atendimento.png" alt="Conversa aberta com o resumo da IA" loading="lazy" /></button>
-              <button type="button" class="tela" data-grande="atendimento-clinicas/img/metricas.png" data-legenda="Métricas: fila atual, espera média e conversas por dia"><img src="atendimento-clinicas/img/metricas.png" alt="Métricas do atendimento" loading="lazy" /></button>
+              <button type="button" class="tela principal" data-grande="img/chatbot-conversas.png" data-legenda="Conversas, com a urgência em primeiro na fila"><img src="img/chatbot-conversas.png" alt="Painel de atendimento com uma conversa urgente no topo da fila" loading="lazy" /></button>
+              <button type="button" class="tela" data-grande="img/chatbot-dados.png" data-legenda="Conversa aberta, com o resumo feito pela IA, etiquetas e contato"><img src="img/chatbot-dados.png" alt="Conversa aberta com o resumo da IA" loading="lazy" /></button>
+              <button type="button" class="tela" data-grande="img/chatbot-paciente.png" data-legenda="Ficha do paciente, com remédios, alergias e a sugestão da IA para a equipe conferir"><img src="img/chatbot-paciente.png" alt="Ficha de um paciente com a lista de remédios" loading="lazy" /></button>
+              <button type="button" class="tela" data-grande="img/chatbot-profissionais.png" data-legenda="Profissionais que acompanham os pacientes"><img src="img/chatbot-profissionais.png" alt="Lista de profissionais" loading="lazy" /></button>
+              <button type="button" class="tela" data-grande="img/chatbot-contatos.png" data-legenda="Contatos e o paciente ligado a cada um"><img src="img/chatbot-contatos.png" alt="Lista de contatos" loading="lazy" /></button>
+              <button type="button" class="tela" data-grande="img/chatbot-metricas.png" data-legenda="Métricas: fila atual, espera média e conversas por dia"><img src="img/chatbot-metricas.png" alt="Métricas do atendimento" loading="lazy" /></button>
             </div>
             <p class="nota">Telas de demonstração, com dados de exemplo.</p>
             <a class="abrir" href="atendimento-clinicas/">Ver a página do serviço</a>

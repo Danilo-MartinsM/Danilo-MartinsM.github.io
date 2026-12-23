@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Atendimento WhatsApp para clínicas</title>
-<meta name="description" content="Uma IA responde primeiro no WhatsApp da clínica, faz a triagem, destaca urgências e entrega cada conversa resumida para a atendente certa.">
+<title>Central de atendimento no WhatsApp para clínicas</title>
+<meta name="description" content="Uma central de atendimento no WhatsApp para clínicas: a IA faz a triagem, a equipe responde por setor e os dados de contatos, pacientes e profissionais ficam no mesmo lugar.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Atendimento WhatsApp com triagem por IA para clínicas">
-<meta property="og:description" content="Uma IA responde primeiro no WhatsApp da clínica, faz a triagem, destaca urgências e entrega cada conversa resumida para a atendente certa.">
+<meta property="og:title" content="Central de atendimento no WhatsApp para clínicas">
+<meta property="og:description" content="Uma central de atendimento no WhatsApp para clínicas: a IA faz a triagem, a equipe responde por setor e os dados de contatos, pacientes e profissionais ficam no mesmo lugar.">
 <meta property="og:url" content="https://danilo-martinsm.github.io/atendimento-clinicas/">
 <meta property="og:image" content="https://danilo-martinsm.github.io/atendimento-clinicas/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -50,7 +50,7 @@ nav b{font-family:"Plus Jakarta Sans",sans-serif;font-size:18px;margin-right:aut
 nav b i{width:28px;height:28px;border-radius:8px;background:var(--leaf);display:grid;place-items:center;font-style:normal}
 nav a{text-decoration:none;font-size:15px;opacity:.9}
 nav a.cta{background:#fff;color:var(--deep);padding:8px 14px;border-radius:8px;font-weight:600;opacity:1}
-@media(max-width:760px){nav .links{display:none}}
+@media(max-width:760px){nav .links{display:none!important}}
 
 /* abertura */
 .hero{background:var(--deep);color:#fff;padding-bottom:0}
@@ -127,8 +127,9 @@ footer{background:var(--deep2);color:#a9c4b6;font-size:14px;padding:22px max(5vw
 <body>
 
 <nav><div class="in">
-  <b><i>✓</i>Triagem WhatsApp</b>
+  <b><i>✓</i>Central de atendimento</b>
   <span class="links" style="display:flex;gap:20px">
+    <a href="#o-que-resolve">O que resolve</a>
     <a href="#como-funciona">Como funciona</a>
     <a href="#recursos">Recursos</a>
     <a href="#lgpd">LGPD</a>
@@ -139,42 +140,52 @@ footer{background:var(--deep2);color:#a9c4b6;font-size:14px;padding:22px max(5vw
 
 <header class="band hero"><div class="in">
   <div>
-    <h1>Cada conversa do WhatsApp chega pronta para a sua equipe.</h1>
-    <p class="lead" style="margin-top:16px">Uma IA responde primeiro, descobre quem está falando e o que a pessoa precisa, e entrega a conversa resumida para a atendente certa. Urgências são destacadas na hora.</p>
+    <h1>O WhatsApp da clínica e a ficha dos pacientes no mesmo lugar.</h1>
+    <p class="lead" style="margin-top:16px">A IA responde primeiro, pergunta quem é e o que a pessoa precisa e passa a conversa resumida para a equipe do setor. Contatos, pacientes e profissionais ficam cadastrados no próprio sistema.</p>
     <div class="acts">
       <a class="btn" href="#contato">Ver uma demonstração</a>
       <a class="btn ghost" href="#planos">Planos a partir de R$ 390 por mês</a>
     </div>
-    <div class="pins"><span>Triagem 24 horas</span><span>Alerta de urgência com SAMU 192</span><span>Vários setores e números</span><span>LGPD</span></div>
+    <div class="pins"><span>Triagem 24 horas</span><span>Alerta de urgência com SAMU 192</span><span>Vários setores e números</span><span>Ficha do paciente</span><span>LGPD</span></div>
   </div>
   <figure class="shot">
     <div class="bar"><span></span><span></span><span></span></div>
-    <img src="img/painel-urgencia.png" alt="Painel da equipe com a fila de conversas; a primeira está marcada como urgente e a IA orientou ligar para o SAMU (192).">
+    <img src="../img/chatbot-conversas.png" alt="Painel da equipe com a fila de conversas; a primeira está marcada como urgente e a IA orientou ligar para o SAMU (192).">
   </figure>
 </div></header>
 
+<section class="band feat" id="o-que-resolve"><div class="in">
+  <h2>O que o sistema resolve</h2>
+  <div class="grid">
+    <div><h3>A equipe repete as mesmas perguntas</h3><p>A IA pergunta quem está falando, de qual paciente e o que precisa. A atendente recebe a conversa com um resumo e os dados que a pessoa informou.</p></div>
+    <div><h3>Cada setor atende em um celular</h3><p>Os números de todos os setores ficam em um painel só. Cada atendente vê as conversas dos setores em que trabalha e pode transferir para outro.</p></div>
+    <div><h3>A mensagem urgente fica no meio das outras</h3><p>A conversa urgente vai para o topo da fila e toca um alarme. Quem escreveu recebe na hora a orientação de ligar para o SAMU (192).</p></div>
+    <div><h3>Os dados do paciente se perdem nas conversas</h3><p>Cada paciente tem uma ficha com plano, remédios, alergias, cuidados, quem fala por ele e quais profissionais o acompanham.</p></div>
+  </div>
+</div></section>
+
 <section class="band" id="como-funciona"><div class="in">
-  <h2>A IA organiza. A sua equipe resolve.</h2>
-  <p class="lead">A atendente não precisa mais perguntar "quem é?", "de qual paciente?" e "o que precisa?" em toda conversa.</p>
+  <h2>Como funciona</h2>
+  <p class="lead">A IA faz só a triagem. Quem resolve o pedido é sempre uma pessoa da equipe.</p>
   <div class="flow">
-    <div><em>1. O paciente escreve</em><p>No mesmo número de WhatsApp que a clínica já usa, a qualquer hora.</p></div>
-    <div><em>2. A IA faz a triagem</em><p>Identifica se é paciente, familiar ou profissional de saúde, entende o assunto e pede só os dados que faltam.</p></div>
-    <div><em>3. Vai para a fila certa</em><p>A conversa entra na fila do setor com perfil, dados e um resumo prontos para ler.</p></div>
-    <div><em>4. A atendente assume</em><p>Responde pelo painel, transfere se for de outro setor e encerra. A decisão é sempre de uma pessoa.</p></div>
+    <div><em>1. A pessoa escreve</em><p>No WhatsApp da clínica, a qualquer hora. Pode ser o paciente, um familiar ou um profissional de saúde.</p></div>
+    <div><em>2. A IA faz a triagem</em><p>Descobre quem está falando, entende o assunto e pede os dados que faltam, poucos de cada vez.</p></div>
+    <div><em>3. Entra na fila do setor</em><p>A conversa chega com o perfil, os dados e um resumo. As urgentes ficam no topo.</p></div>
+    <div><em>4. A atendente assume</em><p>Responde pelo painel, consulta a ficha do paciente, transfere se for de outro setor e encerra.</p></div>
   </div>
 </div></section>
 
 <section class="band alert"><div class="in">
   <div class="n">192</div>
   <div>
-    <h2>Mensagem urgente não fica perdida na fila.</h2>
+    <h2>Urgência vai para o topo da fila</h2>
     <p>Quando alguém descreve falta de ar, desmaio, sangramento ou outro sinal de risco, o sistema orienta ligar para o SAMU (192) na mesma hora, marca a conversa como urgente e toca um alarme diferente no painel. As palavras de alerta são ajustadas à especialidade da clínica.</p>
   </div>
 </div></section>
 
 <section class="band feat" id="recursos"><div class="in">
-  <h2>Tudo o que a equipe usa no dia a dia</h2>
-  <p class="lead">Um painel parecido com o WhatsApp Web, feito para várias atendentes trabalharem ao mesmo tempo.</p>
+  <h2>O que o sistema faz</h2>
+  <p class="lead">O painel é parecido com o WhatsApp Web, e várias atendentes usam ao mesmo tempo.</p>
   <div class="grid">
     <div><h3>Triagem por IA</h3><ul>
       <li>Identifica quem escreve e o motivo do contato.</li>
@@ -184,27 +195,46 @@ footer{background:var(--deep2);color:#a9c4b6;font-size:14px;padding:22px max(5vw
     <div><h3>Painel da equipe</h3><ul>
       <li>Filas por setor: com a IA, aguardando, atendendo e resolvidos.</li>
       <li>Assumir, transferir com nota interna, devolver e encerrar.</li>
+      <li>Nova conversa: a equipe também pode escrever primeiro. Na API oficial, só até 24 horas depois da última mensagem da pessoa.</li>
       <li>Fotos, PDFs e áudios, respostas rápidas e etiquetas coloridas.</li>
       <li>Busca por nome, telefone ou texto, notificações e tema escuro.</li></ul></div>
+    <div><h3>Contatos e pacientes</h3><ul>
+      <li>Ficha do paciente com plano, carteirinha, endereço, remédios, alergias e cuidados.</li>
+      <li>Contatos ligados ao paciente: quem é a filha, o marido ou o responsável.</li>
+      <li>A IA sugere remédios, alergias e cuidados que ouviu na conversa. Só entra na ficha o que a equipe aceitar.</li>
+      <li>Histórico de conversas de cada contato e de cada paciente.</li></ul></div>
+    <div><h3>Profissionais</h3><ul>
+      <li>Médicos, enfermeiros, fisioterapeutas e outros, com registro, especialidade e telefone.</li>
+      <li>Quais pacientes cada profissional acompanha.</li></ul></div>
     <div><h3>Vários setores</h3><ul>
       <li>Cada setor com o próprio número de WhatsApp e a própria fila.</li>
+      <li>Uma atendente pode trabalhar em mais de um setor.</li>
       <li>Contas de atendente e de administrador.</li>
       <li>Horário de funcionamento configurável.</li></ul></div>
     <div><h3>Gestão</h3><ul>
       <li>Quantas conversas chegam por dia e quanto tempo cada uma espera.</li>
       <li>Duração dos atendimentos e resultado da triagem por setor.</li>
+      <li>Nota de 1 a 5 no fim do atendimento, se a clínica quiser.</li>
       <li>Relatórios em Excel com gráficos e em CSV.</li></ul></div>
   </div>
 </div></section>
 
 <section class="band"><div class="in">
   <div class="pair">
-    <figure><img src="img/dados-do-atendimento.png" alt="Conversa aberta com a gaveta de dados do atendimento: resumo da IA, etiquetas e contato."></figure>
-    <div><h2>O resumo chega antes da primeira resposta.</h2><p class="lead">Ao abrir a conversa, a atendente já vê o resumo escrito pela IA, o motivo do contato, os dados coletados e as etiquetas. Tudo pode ser copiado com um clique para o sistema da clínica.</p></div>
+    <figure><img src="../img/chatbot-dados.png" alt="Conversa aberta com a gaveta de dados do atendimento: resumo da IA, etiquetas e contato."></figure>
+    <div><h2>Resumo da conversa</h2><p class="lead">Ao lado da conversa, a atendente vê o resumo escrito pela IA, o motivo do contato, as etiquetas e os dados que a pessoa informou. Dá para copiar com um clique para outro sistema da clínica.</p></div>
   </div>
   <div class="pair rev">
-    <div><h2>Você sabe quanto a fila espera.</h2><p class="lead">A página de métricas mostra a fila agora, a espera média, a maior espera e as conversas por dia, por setor. Os números saem em Excel para a reunião da equipe.</p></div>
-    <figure><img src="img/metricas.png" alt="Página de métricas com fila atual, espera média e um gráfico de conversas por dia."></figure>
+    <div><h2>Ficha do paciente</h2><p class="lead">Plano, remédios, alergias, cuidados e profissionais que acompanham ficam em uma página só. Quando a IA ouve um remédio na conversa, ela mostra a sugestão com a frase que a pessoa escreveu, e a equipe decide se adiciona.</p></div>
+    <figure><img src="../img/chatbot-paciente.png" alt="Ficha de um paciente com dados, remédios e uma sugestão da IA esperando a equipe."></figure>
+  </div>
+  <div class="pair">
+    <figure><img src="../img/chatbot-profissionais.png" alt="Lista de profissionais com função, registro e quantos pacientes cada um acompanha."></figure>
+    <div><h2>Profissionais e seus pacientes</h2><p class="lead">A equipe encontra rápido o contato do médico, da enfermeira ou da fisioterapeuta e vê quais pacientes cada um acompanha.</p></div>
+  </div>
+  <div class="pair rev">
+    <div><h2>Métricas da fila</h2><p class="lead">Mostra a fila agora, a espera média, a maior espera e as conversas por dia, por setor. Os números podem ser baixados em Excel.</p></div>
+    <figure><img src="../img/chatbot-metricas.png" alt="Página de métricas com fila atual, espera média e um gráfico de conversas por dia."></figure>
   </div>
   <p class="small" style="margin-top:28px">Prints com dados de demonstração: nomes e telefones são inventados.</p>
 </div></section>
@@ -245,13 +275,13 @@ footer{background:var(--deep2);color:#a9c4b6;font-size:14px;padding:22px max(5vw
   <h2>Duas formas de ligar o WhatsApp</h2>
   <div class="two">
     <div><h3>API oficial da Meta (recomendada)</h3><p>O caminho aprovado pela Meta, sem risco de bloqueio por ferramenta não oficial. Exige verificar a empresa com CNPJ na Meta e tem tarifa por mensagem, cobrada pela Meta.</p></div>
-    <div class="warn"><h3>Conexão por QR Code</h3><p>Funciona como o WhatsApp Web, sem tarifa e sem verificação. Não é oficial e a Meta pode bloquear o número, por isso é indicada para testes ou volume baixo.</p></div>
+    <div class="warn"><h3>Conexão por QR Code</h3><p>Funciona como o WhatsApp Web, sem tarifa e sem verificação. É a única forma que mostra também os grupos do WhatsApp no painel, para a equipe ler e responder (a IA não participa). Não é oficial e a Meta pode bloquear o número, por isso é indicada para testes ou volume baixo.</p></div>
   </div>
 </div></section>
 
 <section class="band end" id="contato"><div class="in">
   <h2>Veja funcionando com as mensagens da sua clínica.</h2>
-  <p class="lead">Em 30 minutos mostro o painel e um simulador onde você escreve como se fosse um paciente e vê a conversa chegar organizada. Implantação em até 3 semanas.</p>
+  <p class="lead">Em 30 minutos mostro o painel e um simulador onde você escreve como se fosse um paciente e vê a conversa chegar ao painel. Implantação em até 3 semanas.</p>
   <div class="contact">
     <span><b>Danilo Martins</b></span>
     <span>WhatsApp: <a href="https://wa.me/5585981675935" target="_blank" rel="noopener">(85) 98167-5935</a></span>
@@ -259,7 +289,7 @@ footer{background:var(--deep2);color:#a9c4b6;font-size:14px;padding:22px max(5vw
   </div>
 </div></section>
 
-<footer><div class="in">Atendimento por WhatsApp com triagem por IA para clínicas · Fortaleza, CE. A IA faz triagem e não substitui avaliação médica.</div></footer>
+<footer><div class="in">Central de atendimento no WhatsApp para clínicas · Fortaleza, CE. A IA faz triagem e não substitui avaliação médica.</div></footer>
 
 </body>
 </html>
