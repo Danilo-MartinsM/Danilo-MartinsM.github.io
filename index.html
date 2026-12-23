@@ -299,6 +299,8 @@
       .shots-grid figcaption { font-size: .88rem; color: var(--ink-soft); margin-top: 7px; }
       .shots-grid figcaption b { color: var(--ink); }
       .shots-mobile { grid-template-columns: repeat(4, 1fr); }
+      /* Galeria do chatbot: 3 telas, a primeira grande em cima */
+      .shots-destaque figure:first-child { grid-column: 1 / -1; }
       @media (max-width: 860px) { .shots-grid { grid-template-columns: 1fr; } .shots-mobile { grid-template-columns: repeat(2, 1fr); } }
 
       /* Lightbox da galeria do TrackIt */
@@ -504,7 +506,16 @@ profissional.<span class="tk">proximoPasso</span>(); <span class="tp">// primeir
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>WhatsApp oficial</b> — conectado à API oficial do WhatsApp (Meta)</span></li>
               </ul>
               <div class="chips"><span>Node.js</span><span>Express</span><span>Prisma</span><span>Gemini</span><span>WhatsApp</span></div>
-              <a class="p-link" href="https://github.com/Danilo-MartinsM/02-chatbot_clinica" target="_blank" rel="noopener">Ver no GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+              <div class="shots">
+                <div class="shots-head"><h4>Veja o chatbot por dentro</h4></div>
+                <p class="shots-note">Telas de demonstração, com dados de exemplo.</p>
+              <div class="shots-grid shots-destaque">
+                <figure><img src="atendimento-clinicas/img/painel-urgencia.png" alt="Chatbot de clínica — Painel da equipe com uma conversa urgente no topo" loading="lazy"><figcaption><b>Painel da equipe</b> — Fila de conversas com urgência em destaque</figcaption></figure>
+                <figure><img src="atendimento-clinicas/img/dados-do-atendimento.png" alt="Chatbot de clínica — Conversa aberta com o resumo da IA" loading="lazy"><figcaption><b>Dados do atendimento</b> — Resumo da IA, etiquetas e contato</figcaption></figure>
+                <figure><img src="atendimento-clinicas/img/metricas.png" alt="Chatbot de clínica — Métricas do atendimento" loading="lazy"><figcaption><b>Métricas</b> — Fila atual, espera média e conversas por dia</figcaption></figure>
+              </div>
+              </div>
+              <a class="p-link" href="atendimento-clinicas/">Ver a página do serviço<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
             </article>
             <article class="project">
               <span class="p-status p-live">NO AR</span>
@@ -687,7 +698,9 @@ profissional.<span class="tk">proximoPasso</span>(); <span class="tp">// primeir
         var lbCaption = document.getElementById('lbCaption');
         var lbCount = document.getElementById('lbCount');
         var lbIndex = 0;
+        var lbGrid = null; // galeria da imagem clicada
         function lbShots() {
+          if (lbGrid) return lbGrid.querySelectorAll('img');
           var grid = document.querySelector('[data-shots-grid]:not([hidden])') || document.querySelector('[data-shots-grid]');
           return grid ? grid.querySelectorAll('img') : [];
         }
@@ -706,6 +719,7 @@ profissional.<span class="tk">proximoPasso</span>(); <span class="tp">// primeir
         function lbClose() { lightbox.classList.remove('open'); document.body.style.overflow = ''; }
         document.querySelectorAll('.shots-grid img').forEach(function (img, i) {
           img.addEventListener('click', function () {
+            lbGrid = img.closest('.shots-grid');
             var shots = lbShots();
             lbOpen(Array.prototype.indexOf.call(shots, img));
           });
